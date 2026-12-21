@@ -18,21 +18,21 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="docs/screenshots/home.png">
-        <img src="docs/screenshots/home.png" alt="Главная страница" width="100%" />
+        <img src="docs/screenshots/thumbs/home.png" alt="Главная страница" width="100%" />
       </a>
       <br />
       <sub>Главная страница</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="docs/screenshots/course-detail.png">
-        <img src="docs/screenshots/course-detail.png" alt="Страница курса" width="100%" />
+        <img src="docs/screenshots/thumbs/course-detail.png" alt="Страница курса" width="100%" />
       </a>
       <br />
       <sub>Страница курса и учебный план</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="docs/screenshots/my-courses.png">
-        <img src="docs/screenshots/my-courses.png" alt="Мои курсы" width="100%" />
+        <img src="docs/screenshots/thumbs/my-courses.png" alt="Мои курсы" width="100%" />
       </a>
       <br />
       <sub>Мои курсы и прогресс обучения</sub>
@@ -41,21 +41,21 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="docs/screenshots/level-walkthrough.png">
-        <img src="docs/screenshots/level-walkthrough.png" alt="Прохождение 3D-уровня и симуляция" width="100%" />
+        <img src="docs/screenshots/thumbs/level-walkthrough.png" alt="Прохождение 3D-уровня и симуляция" width="100%" />
       </a>
       <br />
       <sub>Прохождение 3D-уровня и симуляция</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="docs/screenshots/data-flow.png">
-        <img src="docs/screenshots/data-flow.png" alt="Потоки данных и пошаговое выполнение" width="100%" />
+        <img src="docs/screenshots/thumbs/data-flow.png" alt="Потоки данных и пошаговое выполнение" width="100%" />
       </a>
       <br />
       <sub>Потоки данных и пошаговое выполнение</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="docs/screenshots/node-types.png">
-        <img src="docs/screenshots/node-types.png" alt="Типы нодов" width="100%" />
+        <img src="docs/screenshots/thumbs/node-types.png" alt="Типы нодов" width="100%" />
       </a>
       <br />
       <sub>Типы нодов (логика и 3D-действия)</sub>
