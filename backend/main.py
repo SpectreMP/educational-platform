@@ -39,9 +39,12 @@ app.add_middleware(
 # Define uploads directory path
 UPLOADS_DIR = os.path.join(os.getcwd(), "static", "uploads")
 COURSE_IMAGES_DIR = os.path.join(UPLOADS_DIR, "course_images")
+os.makedirs(COURSE_IMAGES_DIR, exist_ok=True)
 
 # Static files for thumbnails
-app.mount("/thumbnails", StaticFiles(directory=THUMBNAIL_DIR), name="thumbnails")
+if THUMBNAIL_DIR:
+    os.makedirs(THUMBNAIL_DIR, exist_ok=True)
+    app.mount("/thumbnails", StaticFiles(directory=THUMBNAIL_DIR), name="thumbnails")
 
 # Static files for course images
 app.mount("/static", StaticFiles(directory=os.path.join(os.getcwd(),
